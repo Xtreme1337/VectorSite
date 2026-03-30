@@ -1,0 +1,113 @@
+body {
+    background: #c26565;
+    background: radial-gradient(circle, rgba(194, 101, 101, 1) 0%, rgba(84, 136, 204, 1) 100%);
+}
+
+.header {
+    display:flex;
+}
+
+.headerNav {
+    display:flex;
+    justify-content:flex-start;
+    gap:50px;
+}
+
+a {
+    color:#FFFFFF;
+    text-decoration:none;
+    font-family:JetBrains Mono;
+    cursor:pointer;
+}
+
+.enterButton {
+    display:flex;
+    margin-left:auto;
+    justify-content:center;
+    align-items:center;
+    width:200px;
+    height:50px;
+    border-radius:30px;
+    border:none;
+    cursor:pointer;
+    transition: transform 0.1s, background-color 0.1s;
+}
+
+.enterButton:active {
+    transform:scale(0.80);
+    background-color:#B8B8B8;
+}
+
+.name {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    flex-direction:column;
+}
+
+.siteTitle, .slogan {
+    color:#111111;
+    font-family:JetBrains Mono;
+    font-size:50px;
+}
+
+.aboutUs {
+    text-align:center;
+    font-size:30px;
+    font-family:Iosevka Charon Mono;
+}
+
+.whatWeDeveloping {
+    text-align:center;
+    font-size:20px;
+    font-family:Iosevka Charon Mono;
+}
+
+.ourProjects {
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+.productCard {
+    display:flex;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap:10px;
+    flex-wrap:wrap;
+    width:500px;
+    height:300px;
+    background-color:#B8B8B8;
+    border-radius:20px;
+}
+
+.productName {
+    text-align:center;
+    color:#FFFFFF;
+    font-family:JetBrains Mono;
+    font-size:30px;
+}
+
+.productDescription {
+    text-align:center;
+    font-family:JetBrains Mono;
+    margin-bottom:60px;
+}
+
+.allExplain {
+    text-align:center;
+    font-family:Iosevka Charon Mono;
+    font-size:30px;
+    color:#FFFFFF;
+}
+
+.footerLinks p, .footerLinks a {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    color:#FFFFFF;
+    font-family:JetBrains Mono;
+    font-size:30px;
+    text-align:center;
+}
